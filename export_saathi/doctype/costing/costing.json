@@ -1,7 +1,7 @@
 {
   "doctype": "DocType",
   "name": "Costing",
-  "module": "ExportSaathi",
+  "module": "Export Saathi",
   "custom": 0,
   "is_submittable": 0,
   "track_changes": 1,

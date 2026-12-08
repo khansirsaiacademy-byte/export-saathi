@@ -1,10 +1,13 @@
+import re
 from setuptools import setup, find_packages
 
 with open("requirements.txt") as f:
-    install_requires = f.read().strip().split("\n")
+    install_requires = [line.strip() for line in f if line.strip() and not line.startswith("#")]
 
-# get version from __version__ variable in export_saathi/__init__.py
-from export_saathi import __version__ as version
+# Version __init__.py se padho bina package import kiye -
+# build time par package abhi install nahi hota, import fail hota hai.
+with open("export_saathi/__init__.py") as f:
+    version = re.search(r'__version__ = "([^"]+)"', f.read()).group(1)
 
 setup(
     name="export_saathi",

@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "export_saathi"
+version = "0.1.0"
+description = "Moradabad exporters ke liye ERPNext custom app: Karigar job-work, costing, export documents, buyer orders, catalog, WhatsApp registry."
+authors = [{name = "Khan Sir's AI Academy", email = "khansirsaiacademy@gmail.com"}]
+license = {text = "AGPL-3.0"}
+requires-python = ">=3.11"
+
+[tool.setuptools]
+packages = ["export_saathi"]

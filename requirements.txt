@@ -1,0 +1,1 @@
+# ExportSaathi Phase 1 - no extra PyPI dependencies beyond Frappe/ERPNext.

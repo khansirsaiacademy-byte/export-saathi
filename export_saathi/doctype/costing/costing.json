@@ -1,0 +1,214 @@
+{
+  "doctype": "DocType",
+  "name": "Costing",
+  "module": "ExportSaathi",
+  "custom": 0,
+  "is_submittable": 0,
+  "track_changes": 1,
+  "autoname": "naming_series:",
+  "fields": [
+    {
+      "label": "Costing \u2014 metal weight + labour + plating + packing + freight + margin",
+      "fieldname": "costing_\u2014_metal_weight_+_labour_+_plating_+_packing_+_freight_+_margin_section",
+      "fieldtype": "Section Break"
+    },
+    {
+      "label": "Item",
+      "fieldname": "item",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "read_only": 0,
+      "options": "Item"
+    },
+    {
+      "label": "Buyer",
+      "fieldname": "buyer",
+      "fieldtype": "Link",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Customer"
+    },
+    {
+      "label": "Metal",
+      "fieldname": "metal",
+      "fieldtype": "Link",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Metal Rate"
+    },
+    {
+      "label": "Metal Weight (kg)",
+      "fieldname": "metal_weight",
+      "fieldtype": "Float",
+      "reqd": 0,
+      "read_only": 0
+    },
+    {
+      "label": "Metal Cost (INR)",
+      "fieldname": "metal_cost",
+      "fieldtype": "Currency",
+      "reqd": 0,
+      "read_only": 1
+    },
+    {
+      "label": "Labour Cost (INR)",
+      "fieldname": "labour_cost",
+      "fieldtype": "Currency",
+      "reqd": 0,
+      "read_only": 0,
+      "default": 0
+    },
+    {
+      "label": "Plating Cost (INR)",
+      "fieldname": "plating_cost",
+      "fieldtype": "Currency",
+      "reqd": 0,
+      "read_only": 0,
+      "default": 0
+    },
+    {
+      "label": "Packing Cost (INR)",
+      "fieldname": "packing_cost",
+      "fieldtype": "Currency",
+      "reqd": 0,
+      "read_only": 0,
+      "default": 0
+    },
+    {
+      "label": "Freight Cost (INR)",
+      "fieldname": "freight_cost",
+      "fieldtype": "Currency",
+      "reqd": 0,
+      "read_only": 0,
+      "default": 0
+    },
+    {
+      "label": "Total",
+      "fieldname": "total_col",
+      "fieldtype": "Column Break"
+    },
+    {
+      "label": "Margin %",
+      "fieldname": "margin_pct",
+      "fieldtype": "Percent",
+      "reqd": 0,
+      "read_only": 0,
+      "default": 10
+    },
+    {
+      "label": "Total Cost (INR)",
+      "fieldname": "total_cost",
+      "fieldtype": "Currency",
+      "reqd": 0,
+      "read_only": 1
+    },
+    {
+      "label": "Selling Price (INR)",
+      "fieldname": "selling_price",
+      "fieldtype": "Currency",
+      "reqd": 0,
+      "read_only": 1
+    },
+    {
+      "label": "Currency",
+      "fieldname": "currency",
+      "fieldtype": "Link",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Currency",
+      "default": "INR"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "ExportSaathi Boss",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "ExportSaathi Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Accountant",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Sales",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Godown",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Merchandiser",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 1,
+      "share": 0
+    }
+  ]
+}

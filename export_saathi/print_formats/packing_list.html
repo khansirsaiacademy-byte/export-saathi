@@ -1,0 +1,7 @@
+<!-- Packing List — Jinja print format. CBM: utils/cbm.py se calculate hota hai. -->
+<div style="font-family: sans-serif;">
+  <h2>{{ doc.company }} — Packing List</h2>
+  <p>Buyer: {{ doc.buyer }} | Order: {{ doc.buyer_order }}</p>
+  <table border="1" cellpadding="6"><tr><th>Cartons</th><th>Gross Wt (kg)</th><th>Net Wt (kg)</th><th>CBM</th></tr>
+  <tr><td>{{ doc.no_of_cartons }}</td><td>{{ doc.gross_weight }}</td><td>{{ doc.net_weight }}</td><td>{{ doc.cbm }}</td></tr></table>
+</div>

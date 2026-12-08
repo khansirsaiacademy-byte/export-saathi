@@ -1,0 +1,6 @@
+<!-- Catalog PDF — Jinja print format. Buyer-specific, show_prices ke hisab se price dikhega/chhupega. -->
+<div style="font-family: sans-serif;">
+  <h1>{{ doc.catalog_name }} — {{ doc.version }}</h1>
+  <p>Currency: {{ doc.currency }} | Prices: {{ 'Shown' if doc.show_prices else 'Hidden (agent copy)' }}</p>
+  <p>Har product par QR code Phase 2 me (catalog tracking ke saath) — Phase 1 me product code + photo + price list.</p>
+</div>

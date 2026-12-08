@@ -1,0 +1,164 @@
+{
+  "doctype": "DocType",
+  "name": "Catalog",
+  "module": "ExportSaathi",
+  "custom": 0,
+  "is_submittable": 0,
+  "track_changes": 1,
+  "autoname": "naming_series:",
+  "fields": [
+    {
+      "label": "Catalog",
+      "fieldname": "catalog_section",
+      "fieldtype": "Section Break"
+    },
+    {
+      "label": "Catalog Name",
+      "fieldname": "catalog_name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "read_only": 0
+    },
+    {
+      "label": "Buyer",
+      "fieldname": "buyer",
+      "fieldtype": "Link",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Customer"
+    },
+    {
+      "label": "Currency",
+      "fieldname": "currency",
+      "fieldtype": "Link",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Currency",
+      "default": "USD"
+    },
+    {
+      "label": "Show Prices",
+      "fieldname": "show_prices",
+      "fieldtype": "Check",
+      "reqd": 0,
+      "read_only": 0,
+      "default": 1
+    },
+    {
+      "label": "Version",
+      "fieldname": "version",
+      "fieldtype": "Data",
+      "reqd": 0,
+      "read_only": 0,
+      "default": "V1"
+    },
+    {
+      "label": "Status",
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Draft\nReady\nSent",
+      "default": "Draft"
+    },
+    {
+      "label": "PDF File",
+      "fieldname": "pdf_file",
+      "fieldtype": "Attach",
+      "reqd": 0,
+      "read_only": 0
+    }
+  ],
+  "permissions": [
+    {
+      "role": "ExportSaathi Boss",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "ExportSaathi Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Accountant",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Sales",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Godown",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Merchandiser",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 1,
+      "share": 0
+    }
+  ]
+}

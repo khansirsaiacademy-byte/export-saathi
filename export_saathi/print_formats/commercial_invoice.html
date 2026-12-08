@@ -1,0 +1,6 @@
+<!-- Commercial Invoice — Jinja print format -->
+<div style="font-family: sans-serif;">
+  <h2>{{ doc.company }} — Commercial Invoice</h2>
+  <p>Buyer: {{ doc.buyer }} | Date: {{ doc.document_date }} | Currency: {{ doc.currency }}</p>
+  <p>Invoice No: {{ doc.invoice_no or 'Draft' }} | Order: {{ doc.buyer_order }} | Shipping Bill: {{ doc.shipping_bill_no or '-' }}</p>
+</div>

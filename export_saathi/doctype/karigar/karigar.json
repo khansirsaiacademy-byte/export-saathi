@@ -1,0 +1,166 @@
+{
+  "doctype": "DocType",
+  "name": "Karigar",
+  "module": "ExportSaathi",
+  "custom": 0,
+  "is_submittable": 0,
+  "track_changes": 1,
+  "autoname": "field:karigar_name",
+  "fields": [
+    {
+      "label": "Karigar Details",
+      "fieldname": "karigar_details_section",
+      "fieldtype": "Section Break"
+    },
+    {
+      "label": "Karigar Name",
+      "fieldname": "karigar_name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "read_only": 0
+    },
+    {
+      "label": "Phone (WhatsApp)",
+      "fieldname": "phone",
+      "fieldtype": "Data",
+      "reqd": 0,
+      "read_only": 0
+    },
+    {
+      "label": "Skill",
+      "fieldname": "skill",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Casting\nPolishing\nPlating\nEngraving\nLacquer\nQC\nPacking\nOther"
+    },
+    {
+      "label": "Piece Rate (INR)",
+      "fieldname": "piece_rate",
+      "fieldtype": "Currency",
+      "reqd": 0,
+      "read_only": 0
+    },
+    {
+      "label": "Payment",
+      "fieldname": "payment_col",
+      "fieldtype": "Column Break"
+    },
+    {
+      "label": "Advance / Udhaar (INR)",
+      "fieldname": "advance_balance",
+      "fieldtype": "Currency",
+      "reqd": 0,
+      "read_only": 0,
+      "default": 0
+    },
+    {
+      "label": "Status",
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Active\nInactive",
+      "default": "Active"
+    },
+    {
+      "label": "Address",
+      "fieldname": "address",
+      "fieldtype": "Small Text",
+      "reqd": 0,
+      "read_only": 0
+    }
+  ],
+  "permissions": [
+    {
+      "role": "ExportSaathi Boss",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "ExportSaathi Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Accountant",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Sales",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Godown",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Merchandiser",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "doctype": "DocType",
+  "name": "Metal Rate",
+  "module": "ExportSaathi",
+  "custom": 0,
+  "is_submittable": 0,
+  "track_changes": 1,
+  "autoname": "field:metal",
+  "fields": [
+    {
+      "label": "Metal Rate \u2014 Phase 1: MANUAL entry only (auto-feed Phase 2 me jaanch ke baad)",
+      "fieldname": "metal_rate_\u2014_phase_1:_manual_entry_only_(auto-feed_phase_2_me_jaanch_ke_baad)_section",
+      "fieldtype": "Section Break"
+    },
+    {
+      "label": "Metal",
+      "fieldname": "metal",
+      "fieldtype": "Select",
+      "reqd": 1,
+      "read_only": 0,
+      "options": "Brass\nCopper\nZinc\nAluminium\nNickel"
+    },
+    {
+      "label": "Rate (INR/kg)",
+      "fieldname": "rate",
+      "fieldtype": "Currency",
+      "reqd": 1,
+      "read_only": 0
+    },
+    {
+      "label": "USD / INR",
+      "fieldname": "usd_inr",
+      "fieldtype": "Float",
+      "reqd": 0,
+      "read_only": 0
+    },
+    {
+      "label": "Rate Date",
+      "fieldname": "rate_date",
+      "fieldtype": "Date",
+      "reqd": 1,
+      "read_only": 0
+    },
+    {
+      "label": "Source",
+      "fieldname": "source",
+      "fieldtype": "Data",
+      "reqd": 0,
+      "read_only": 0,
+      "default": "Manual entry"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "ExportSaathi Boss",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "ExportSaathi Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Accountant",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Sales",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Godown",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Merchandiser",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    }
+  ]
+}

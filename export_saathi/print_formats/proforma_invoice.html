@@ -1,0 +1,7 @@
+<!-- Proforma Invoice — Jinja print format (ERPNext Print Format me paste karo) -->
+<div style="font-family: sans-serif;">
+  <h2>{{ doc.company }} — Proforma Invoice</h2>
+  <p>Buyer: {{ doc.buyer }} | Date: {{ doc.document_date }} | Currency: {{ doc.currency }}</p>
+  <p>Invoice No: {{ doc.invoice_no or 'Draft' }} | Order: {{ doc.buyer_order }}</p>
+  <p><b>Note:</b> Ye proforma hai — final Commercial Invoice alag se banegi. Amounts Buyer Order se aate hain.</p>
+</div>

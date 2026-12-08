@@ -1,0 +1,195 @@
+{
+  "doctype": "DocType",
+  "name": "Buyer Order",
+  "module": "ExportSaathi",
+  "custom": 0,
+  "is_submittable": 0,
+  "track_changes": 1,
+  "autoname": "naming_series:",
+  "fields": [
+    {
+      "label": "Buyer Order",
+      "fieldname": "buyer_order_section",
+      "fieldtype": "Section Break"
+    },
+    {
+      "label": "Buyer",
+      "fieldname": "buyer",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "read_only": 0,
+      "options": "Customer"
+    },
+    {
+      "label": "Country",
+      "fieldname": "country",
+      "fieldtype": "Link",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Country"
+    },
+    {
+      "label": "Sales Order",
+      "fieldname": "sales_order",
+      "fieldtype": "Link",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Sales Order"
+    },
+    {
+      "label": "Order Status",
+      "fieldname": "order_status",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Inquiry\nQuotation\nConfirmed\nIn Production\nPacked\nDispatched\nDelivered",
+      "default": "Inquiry"
+    },
+    {
+      "label": "Delivery Date",
+      "fieldname": "delivery_date",
+      "fieldtype": "Date",
+      "reqd": 0,
+      "read_only": 0
+    },
+    {
+      "label": "Payment Terms",
+      "fieldname": "payment_terms",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Advance\nTT\nLC\n30 Days\n60 Days\n90 Days"
+    },
+    {
+      "label": "LC No",
+      "fieldname": "lc_no",
+      "fieldtype": "Data",
+      "reqd": 0,
+      "read_only": 0
+    },
+    {
+      "label": "LC Expiry",
+      "fieldname": "lc_expiry",
+      "fieldtype": "Date",
+      "reqd": 0,
+      "read_only": 0
+    },
+    {
+      "label": "Payment Status",
+      "fieldname": "payment_status",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Unpaid\nPartially Paid\nPaid\nOverdue",
+      "default": "Unpaid"
+    },
+    {
+      "label": "Currency",
+      "fieldname": "currency",
+      "fieldtype": "Link",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Currency",
+      "default": "USD"
+    },
+    {
+      "label": "Total Amount",
+      "fieldname": "total_amount",
+      "fieldtype": "Currency",
+      "reqd": 0,
+      "read_only": 0
+    }
+  ],
+  "permissions": [
+    {
+      "role": "ExportSaathi Boss",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "ExportSaathi Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Accountant",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Sales",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Godown",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Merchandiser",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 1,
+      "share": 0
+    }
+  ]
+}

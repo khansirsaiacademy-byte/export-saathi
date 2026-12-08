@@ -1,0 +1,221 @@
+{
+  "doctype": "DocType",
+  "name": "Karigar Job Work",
+  "module": "ExportSaathi",
+  "custom": 0,
+  "is_submittable": 0,
+  "track_changes": 1,
+  "autoname": "naming_series:",
+  "fields": [
+    {
+      "label": "Job Work",
+      "fieldname": "job_work_section",
+      "fieldtype": "Section Break"
+    },
+    {
+      "label": "Karigar",
+      "fieldname": "karigar",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "read_only": 0,
+      "options": "Karigar"
+    },
+    {
+      "label": "Item",
+      "fieldname": "item",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "read_only": 0,
+      "options": "Item"
+    },
+    {
+      "label": "Stage",
+      "fieldname": "stage",
+      "fieldtype": "Select",
+      "reqd": 1,
+      "read_only": 0,
+      "options": "Casting\nPolishing\nPlating\nLacquer\nQC\nPacking"
+    },
+    {
+      "label": "Status",
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Draft\nPending Approval\nIssued\nPartially Returned\nReturned\nRejected",
+      "default": "Draft"
+    },
+    {
+      "label": "Quantity / Weight",
+      "fieldname": "quantity_/_weight_col",
+      "fieldtype": "Column Break"
+    },
+    {
+      "label": "Qty Issued",
+      "fieldname": "qty_issued",
+      "fieldtype": "Float",
+      "reqd": 1,
+      "read_only": 0
+    },
+    {
+      "label": "Qty Returned",
+      "fieldname": "qty_returned",
+      "fieldtype": "Float",
+      "reqd": 0,
+      "read_only": 0,
+      "default": 0
+    },
+    {
+      "label": "Wastage Qty",
+      "fieldname": "wastage_qty",
+      "fieldtype": "Float",
+      "reqd": 0,
+      "read_only": 1,
+      "default": 0
+    },
+    {
+      "label": "Weight Issued (kg)",
+      "fieldname": "weight_issued",
+      "fieldtype": "Float",
+      "reqd": 0,
+      "read_only": 0
+    },
+    {
+      "label": "Weight Returned (kg)",
+      "fieldname": "weight_returned",
+      "fieldtype": "Float",
+      "reqd": 0,
+      "read_only": 0
+    },
+    {
+      "label": "Issue Date",
+      "fieldname": "issue_date",
+      "fieldtype": "Date",
+      "reqd": 0,
+      "read_only": 0
+    },
+    {
+      "label": "Expected Return Date",
+      "fieldname": "expected_return_date",
+      "fieldtype": "Date",
+      "reqd": 0,
+      "read_only": 0
+    },
+    {
+      "label": "Source",
+      "fieldname": "source",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Web Panel\nWhatsApp\nAI Draft",
+      "default": "Web Panel"
+    },
+    {
+      "label": "Approved By",
+      "fieldname": "approved_by",
+      "fieldtype": "Link",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "User"
+    },
+    {
+      "label": "Approval Note",
+      "fieldname": "approval_note",
+      "fieldtype": "Small Text",
+      "reqd": 0,
+      "read_only": 0
+    }
+  ],
+  "permissions": [
+    {
+      "role": "ExportSaathi Boss",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "ExportSaathi Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Accountant",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Sales",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Godown",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Merchandiser",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    }
+  ]
+}

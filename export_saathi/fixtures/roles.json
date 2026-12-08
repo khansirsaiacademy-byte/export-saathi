@@ -1,0 +1,32 @@
+[
+  {
+    "doctype": "Role",
+    "role_name": "ExportSaathi Boss",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "ExportSaathi Manager",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "ExportSaathi Accountant",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "ExportSaathi Sales",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "ExportSaathi Godown",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "ExportSaathi Merchandiser",
+    "desk_access": 1
+  }
+]

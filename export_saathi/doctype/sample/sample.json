@@ -1,0 +1,155 @@
+{
+  "doctype": "DocType",
+  "name": "Sample",
+  "module": "ExportSaathi",
+  "custom": 0,
+  "is_submittable": 0,
+  "track_changes": 1,
+  "autoname": "naming_series:",
+  "fields": [
+    {
+      "label": "Sample Tracking (basic stub \u2014 Phase 2 me poora)",
+      "fieldname": "sample_tracking_(basic_stub_\u2014_phase_2_me_poora)_section",
+      "fieldtype": "Section Break"
+    },
+    {
+      "label": "Buyer",
+      "fieldname": "buyer",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "read_only": 0,
+      "options": "Customer"
+    },
+    {
+      "label": "Item",
+      "fieldname": "item",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "read_only": 0,
+      "options": "Item"
+    },
+    {
+      "label": "Sent Date",
+      "fieldname": "sent_date",
+      "fieldtype": "Date",
+      "reqd": 0,
+      "read_only": 0
+    },
+    {
+      "label": "Courier",
+      "fieldname": "courier",
+      "fieldtype": "Data",
+      "reqd": 0,
+      "read_only": 0
+    },
+    {
+      "label": "Sample Cost (INR)",
+      "fieldname": "sample_cost",
+      "fieldtype": "Currency",
+      "reqd": 0,
+      "read_only": 0,
+      "default": 0
+    },
+    {
+      "label": "Status",
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Pending\nApproved\nRejected",
+      "default": "Pending"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "ExportSaathi Boss",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "ExportSaathi Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Accountant",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Sales",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Godown",
+      "read": 1,
+      "write": 0,
+      "create": 0,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 0,
+      "share": 0
+    },
+    {
+      "role": "ExportSaathi Merchandiser",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0,
+      "report": 1,
+      "export": 0,
+      "print": 1,
+      "email": 1,
+      "share": 0
+    }
+  ]
+}

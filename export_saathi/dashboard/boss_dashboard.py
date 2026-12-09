@@ -20,6 +20,13 @@ def get_boss_summary():
             "SELECT karigar, SUM(qty_issued - qty_returned) AS pending_qty FROM `tabKarigar Job Work` "
             "WHERE status IN ('Issued','Partially Returned') GROUP BY karigar ORDER BY pending_qty DESC LIMIT 10",
             as_dict=True),
+        "takada_pending": frappe.db.sql(
+            "SELECT name, karigar, item, expected_return_date, last_followup_date, vendor_reply, takada_by "
+            "FROM `tabKarigar Job Work` "
+            "WHERE status IN ('Issued','Partially Returned') "
+            "AND (vendor_reply IS NULL OR vendor_reply != 'Tayar hai') "
+            "ORDER BY expected_return_date LIMIT 10",
+            as_dict=True),
     }
 
 def send_daily_alerts():

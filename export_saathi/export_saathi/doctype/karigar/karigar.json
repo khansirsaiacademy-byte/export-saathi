@@ -35,6 +35,15 @@
       "options": "Casting\nPolishing\nPlating\nEngraving\nLacquer\nQC\nPacking\nOther"
     },
     {
+      "label": "Vendor Type",
+      "fieldname": "vendor_type",
+      "fieldtype": "Select",
+      "reqd": 0,
+      "read_only": 0,
+      "options": "Factory ke andar\nFactory ke bahar",
+      "default": "Factory ke andar"
+    },
+    {
       "label": "Piece Rate (INR)",
       "fieldname": "piece_rate",
       "fieldtype": "Currency",

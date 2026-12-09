@@ -33,7 +33,7 @@ frappe.pages["team-onboarding"].on_page_load = function (wrapper) {
 
 	function load_list() {
 		frappe.call({
-			method: "export_saathi.doctype.team_member.team_member.get_team_list",
+			method: "export_saathi.export_saathi.doctype.team_member.team_member.get_team_list",
 			callback: function (r) {
 				render_list(r.message || []);
 			},
@@ -81,21 +81,21 @@ frappe.pages["team-onboarding"].on_page_load = function (wrapper) {
 				frappe.set_route("Form", "Team Member", name);
 			} else if (action === "onboard") {
 				ask_password(__("Initial Password (kam se kam 8 characters)"), function (pw) {
-					call_action("export_saathi.doctype.team_member.team_member.onboard_team_member",
+					call_action("export_saathi.export_saathi.doctype.team_member.team_member.onboard_team_member",
 						{ docname: name, initial_password: pw });
 				});
 			} else if (action === "reset") {
 				ask_password(__("Naya Password (kam se kam 8 characters)"), function (pw) {
-					call_action("export_saathi.doctype.team_member.team_member.reset_team_member_password",
+					call_action("export_saathi.export_saathi.doctype.team_member.team_member.reset_team_member_password",
 						{ docname: name, new_password: pw });
 				});
 			} else if (action === "disable") {
 				frappe.confirm(__("Disable karein? User login aur WhatsApp Registry bhi band ho jayenge."), function () {
-					call_action("export_saathi.doctype.team_member.team_member.disable_team_member", { docname: name });
+					call_action("export_saathi.export_saathi.doctype.team_member.team_member.disable_team_member", { docname: name });
 				});
 			} else if (action === "remove") {
 				frappe.confirm(__("Remove karein? Member Disable ho jayega, record audit ke liye rahega."), function () {
-					call_action("export_saathi.doctype.team_member.team_member.remove_team_member", { docname: name });
+					call_action("export_saathi.export_saathi.doctype.team_member.team_member.remove_team_member", { docname: name });
 				});
 			}
 		});

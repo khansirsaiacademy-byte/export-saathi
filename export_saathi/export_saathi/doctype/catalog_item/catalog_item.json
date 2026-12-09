@@ -5,7 +5,8 @@
   "custom": 0,
   "is_submittable": 0,
   "track_changes": 1,
-  "autoname": "naming_series:",
+  "istable": 1,
+  "autoname": "field:item",
   "fields": [
     {
       "label": "Item",

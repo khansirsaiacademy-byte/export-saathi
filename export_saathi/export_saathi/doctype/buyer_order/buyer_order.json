@@ -5,7 +5,7 @@
   "custom": 0,
   "is_submittable": 0,
   "track_changes": 1,
-  "autoname": "naming_series:",
+  "autoname": "format:BO-{YYYY}-{####}",
   "fields": [
     {
       "label": "Buyer Order",

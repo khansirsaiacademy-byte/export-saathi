@@ -1,6 +1,60 @@
-<!-- Catalog PDF — Jinja print format. Buyer-specific, show_prices ke hisab se price dikhega/chhupega. -->
-<div style="font-family: sans-serif;">
-  <h1>{{ doc.catalog_name }} — {{ doc.version }}</h1>
-  <p>Currency: {{ doc.currency }} | Prices: {{ 'Shown' if doc.show_prices else 'Hidden (agent copy)' }}</p>
-  <p>Har product par QR code Phase 2 me (catalog tracking ke saath) — Phase 1 me product code + photo + price list.</p>
+<!-- Catalog PDF — COMPLETE Jinja print format.
+     ERPNext me Print Format "Catalog PDF" (DocType: Catalog) me paste karo.
+     Buyer-specific catalog: product photo + details + price.
+     - Photo linked Item.image se aati hai; URL absolute banaya jata hai
+       (frappe.utils.get_url) taaki wkhtmltopdf PDF me photo fetch kar sake.
+     - show_prices off ho to price column chhup jata hai (agent copy).
+     - Price: row.price_override, warna Item ka standard_rate.
+     - Inline <style> only; product photo ke alawa koi image nahi, koi external link nahi. -->
+<style>
+  .catalog-pdf { font-family: sans-serif; color: #222; }
+  .catalog-pdf h1 { font-size: 20px; margin: 0 0 4px 0; }
+  .catalog-pdf .meta { font-size: 12px; color: #555; margin-bottom: 12px; }
+  .catalog-pdf table { width: 100%; border-collapse: collapse; }
+  .catalog-pdf th, .catalog-pdf td { border: 1px solid #ccc; padding: 6px; vertical-align: top; font-size: 12px; }
+  .catalog-pdf th { background: #f2f2f2; text-align: left; }
+  .catalog-pdf img { width: 90px; height: 90px; object-fit: cover; display: block; }
+  .catalog-pdf .no-photo { width: 90px; height: 90px; background: #eee; color: #888; font-size: 11px; text-align: center; line-height: 90px; }
+  .catalog-pdf .price { text-align: right; white-space: nowrap; }
+  .catalog-pdf .item-code { color: #555; font-size: 11px; }
+  .catalog-pdf .foot { font-size: 11px; color: #888; margin-top: 10px; }
+</style>
+<div class="catalog-pdf">
+  <h1>{{ doc.catalog_name }}</h1>
+  <div class="meta">Catalog {{ doc.name }} | Version {{ doc.version }} | Buyer: {{ doc.buyer or "-" }} | Currency: {{ doc.currency }} | Status: {{ doc.status }}</div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 30px;">#</th>
+        <th style="width: 100px;">Photo</th>
+        <th>Product</th>
+        <th>Description</th>
+        {% if doc.show_prices %}<th class="price">Price ({{ doc.currency }})</th>{% endif %}
+      </tr>
+    </thead>
+    <tbody>
+      {% if doc.items %}
+      {% for row in doc.items %}
+        {% set item_doc = frappe.get_doc("Item", row.item) if row.item else None %}
+        {% set price = row.price_override if row.price_override is not none else (item_doc.standard_rate or 0) if item_doc else 0 %}
+        <tr>
+          <td>{{ loop.index }}</td>
+          <td>
+            {% if item_doc and item_doc.image %}
+              <img src="{{ frappe.utils.get_url(item_doc.image) }}">
+            {% else %}
+              <div class="no-photo">No photo</div>
+            {% endif %}
+          </td>
+          <td><b>{{ item_doc.item_name if item_doc else row.item }}</b><br><span class="item-code">{{ row.item }}</span></td>
+          <td>{{ item_doc.description if item_doc else "" }}</td>
+          {% if doc.show_prices %}<td class="price">{{ "%.2f"|format(price) }}</td>{% endif %}
+        </tr>
+      {% endfor %}
+      {% else %}
+        <tr><td colspan="{{ 5 if doc.show_prices else 4 }}" style="text-align: center; color: #888;">No items in this catalog yet.</td></tr>
+      {% endif %}
+    </tbody>
+  </table>
+  <p class="foot">Prices: {{ "Shown" if doc.show_prices else "Hidden (agent copy)" }}</p>
 </div>
